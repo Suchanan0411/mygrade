@@ -1,0 +1,90 @@
+/* ธีมแม่โจ้: เขียว #006400, เหลืองทอง #FFD700, ขาว #FFFFFF */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #F5F5F5;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Input และ Button */
+.input-box {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 4px 0;
+}
+
+.btn {
+  padding: 10px 16px;
+  margin: 6px 2px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-add {
+  background-color: #006400; /* เขียวแม่โจ้ */
+  color: white;
+}
+
+.btn-add:hover {
+  background-color: #004d00;
+}
+
+.btn-calc {
+  background-color: #FFD700; /* เหลืองทอง */
+  color: #006400;
+}
+
+.btn-calc:hover {
+  background-color: #e6c200;
+}
+
+.btn-delete {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #d9363e;
+}
+
+/* รายวิชา */
+.subject-list {
+  margin-top: 12px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.subject-list th, .subject-list td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.subject-list th {
+  background-color: #006400;
+  color: white;
+}
+
+.grade-F {
+  color: red;
+  font-weight: bold;
+}
+
+/* ผล GPA */
+.gpa-result {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #006400;
+}
